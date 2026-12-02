@@ -1,10 +1,11 @@
 [package]
 name = "order"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 repository = "https://github.com/kylestang/order"
 description = "A simple tool to reorder command line arguments for other programs"
 license = "ISC"
+keywords = ["terminal", "bash", "command", "command-line", "cli"]
 
 [profile.release]
 codegen-units = 1

@@ -2,9 +2,9 @@
 
 *Bring order to your terminal, and therefore, your life*
 
-You were adrift for so long, lost in a chaotic and uncaring world. You lay awake at night, wondering if it would ever make sense. "What's the point of it all?" You cried while pressing the left arrow key. "Is this all there is?", you screamed, "adding a flag to the start of a curl command?!"
+You were adrift for so long, lost in a chaotic and uncaring world. You lay awake at night, wondering if it would ever make sense. "What's the point of it all?" You cried while mashing the left arrow key. "Is this all there is?", you screamed, "adding a flag to the start of a curl command?!"
 
-Then you found `order`. With the power of `order` you defeated the chaos that consumed you. You set your terminal right, your command line arguments each in their proper place. You found inner peace, and breathed in the light of a glorious new dawn!
+Then you found `order`. With the power of `order` you defeated the chaos that consumed you. You set your ~~terminal~~ life right, your command line arguments each in their proper place. You found inner peace, and breathed in the light of a glorious new dawn!
 
 ## Install
 
