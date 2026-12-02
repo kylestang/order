@@ -2,6 +2,9 @@
 name = "order"
 version = "0.1.0"
 edition = "2024"
+repository = "https://github.com/kylestang/order"
+description = "A simple tool to reorder command line arguments for other programs"
+license = "ISC"
 
 [profile.release]
 codegen-units = 1
